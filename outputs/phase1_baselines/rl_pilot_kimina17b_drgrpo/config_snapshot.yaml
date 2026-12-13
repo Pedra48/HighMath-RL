@@ -1,0 +1,33 @@
+experiment:
+  run_name: lean4_pilot_kimina17b_drgrpo
+  seed: 42
+  output_dir: /content/lean_work/rl_outputs
+  mode: verl
+train:
+  total_steps: 20
+  prompt_batch_size: 8
+  rollout_budget_per_step: 64
+  adv_estimator: dr_grpo
+  reduction: constant_norm
+  group_balanced: false
+  max_response_length: 2048
+  kl_coef: 0.0
+  clip_low: 0.2
+  clip_high: 0.2
+  log_interval: 5
+  eval_interval: 5
+belief:
+  name: none
+  params: {}
+selector:
+  name: uniform
+  params: {}
+allocator:
+  name: uniform
+  params: {}
+post_rollout:
+  name: noop
+  params: {}
+reward_shaper:
+  name: none
+  params: {}

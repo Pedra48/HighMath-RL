@@ -1,0 +1,97 @@
+{
+  "input_total": 393,
+  "eligible_verified": 218,
+  "train_count": 173,
+  "val_count": 45,
+  "train_by_book": {
+    "peizhuan": 88,
+    "whitebook": 85
+  },
+  "val_by_book": {
+    "peizhuan": 22,
+    "whitebook": 23
+  },
+  "prompt_style": "kimina",
+  "per_chapter": {
+    "pz_ch01": {
+      "total": 18,
+      "train": 14,
+      "val": 4
+    },
+    "pz_ch02": {
+      "total": 18,
+      "train": 14,
+      "val": 4
+    },
+    "pz_ch03": {
+      "total": 19,
+      "train": 15,
+      "val": 4
+    },
+    "pz_ch04": {
+      "total": 22,
+      "train": 18,
+      "val": 4
+    },
+    "pz_ch05": {
+      "total": 16,
+      "train": 13,
+      "val": 3
+    },
+    "pz_ch06": {
+      "total": 17,
+      "train": 14,
+      "val": 3
+    },
+    "wb_ch01": {
+      "total": 10,
+      "train": 8,
+      "val": 2
+    },
+    "wb_ch02": {
+      "total": 19,
+      "train": 15,
+      "val": 4
+    },
+    "wb_ch03": {
+      "total": 12,
+      "train": 10,
+      "val": 2
+    },
+    "wb_ch04": {
+      "total": 6,
+      "train": 4,
+      "val": 2
+    },
+    "wb_ch05": {
+      "total": 14,
+      "train": 11,
+      "val": 3
+    },
+    "wb_ch06": {
+      "total": 11,
+      "train": 9,
+      "val": 2
+    },
+    "wb_ch07": {
+      "total": 12,
+      "train": 10,
+      "val": 2
+    },
+    "wb_ch08": {
+      "total": 10,
+      "train": 8,
+      "val": 2
+    },
+    "wb_ch09": {
+      "total": 6,
+      "train": 4,
+      "val": 2
+    },
+    "wb_ch10": {
+      "total": 8,
+      "train": 6,
+      "val": 2
+    }
+  }
+}

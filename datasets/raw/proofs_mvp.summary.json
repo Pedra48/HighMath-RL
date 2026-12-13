@@ -1,0 +1,185 @@
+{
+  "total_problems": 393,
+  "output_path": "datasets/raw/proofs_mvp.jsonl",
+  "per_chapter_target": 25,
+  "min_lean_friendly": 3,
+  "chapters": [
+    {
+      "book": "whitebook",
+      "chapter_id": "wb_ch01",
+      "chapter_name": "第1章 行列式",
+      "target": 25,
+      "extracted": 18,
+      "raw_clean_found": 18,
+      "pairs_scanned": 14,
+      "api_calls": 14,
+      "errors": 0
+    },
+    {
+      "book": "whitebook",
+      "chapter_id": "wb_ch02",
+      "chapter_name": "第2章 矩阵",
+      "target": 25,
+      "extracted": 25,
+      "raw_clean_found": 36,
+      "pairs_scanned": 10,
+      "api_calls": 10,
+      "errors": 0
+    },
+    {
+      "book": "whitebook",
+      "chapter_id": "wb_ch03",
+      "chapter_name": "第3章 线性空间与线性方程组",
+      "target": 25,
+      "extracted": 25,
+      "raw_clean_found": 32,
+      "pairs_scanned": 10,
+      "api_calls": 10,
+      "errors": 0
+    },
+    {
+      "book": "whitebook",
+      "chapter_id": "wb_ch04",
+      "chapter_name": "第4章 线性映射",
+      "target": 25,
+      "extracted": 25,
+      "raw_clean_found": 44,
+      "pairs_scanned": 10,
+      "api_calls": 10,
+      "errors": 0
+    },
+    {
+      "book": "whitebook",
+      "chapter_id": "wb_ch05",
+      "chapter_name": "第5章 多项式",
+      "target": 25,
+      "extracted": 25,
+      "raw_clean_found": 44,
+      "pairs_scanned": 10,
+      "api_calls": 10,
+      "errors": 0
+    },
+    {
+      "book": "whitebook",
+      "chapter_id": "wb_ch06",
+      "chapter_name": "第6章 特征值",
+      "target": 25,
+      "extracted": 25,
+      "raw_clean_found": 36,
+      "pairs_scanned": 10,
+      "api_calls": 10,
+      "errors": 0
+    },
+    {
+      "book": "whitebook",
+      "chapter_id": "wb_ch07",
+      "chapter_name": "第7章 相似标准型",
+      "target": 25,
+      "extracted": 25,
+      "raw_clean_found": 35,
+      "pairs_scanned": 10,
+      "api_calls": 10,
+      "errors": 0
+    },
+    {
+      "book": "whitebook",
+      "chapter_id": "wb_ch08",
+      "chapter_name": "第8章 二次型",
+      "target": 25,
+      "extracted": 25,
+      "raw_clean_found": 38,
+      "pairs_scanned": 10,
+      "api_calls": 10,
+      "errors": 0
+    },
+    {
+      "book": "whitebook",
+      "chapter_id": "wb_ch09",
+      "chapter_name": "第9章 内积空间",
+      "target": 25,
+      "extracted": 25,
+      "raw_clean_found": 36,
+      "pairs_scanned": 10,
+      "api_calls": 10,
+      "errors": 0
+    },
+    {
+      "book": "whitebook",
+      "chapter_id": "wb_ch10",
+      "chapter_name": "第10章 双线性型",
+      "target": 25,
+      "extracted": 25,
+      "raw_clean_found": 28,
+      "pairs_scanned": 7,
+      "api_calls": 7,
+      "errors": 0
+    },
+    {
+      "book": "peizhuan",
+      "chapter_id": "pz_ch01",
+      "chapter_name": "第1章 一元函数极限",
+      "target": 25,
+      "extracted": 25,
+      "raw_clean_found": 26,
+      "pairs_scanned": 10,
+      "api_calls": 10,
+      "errors": 1
+    },
+    {
+      "book": "peizhuan",
+      "chapter_id": "pz_ch02",
+      "chapter_name": "第2章 一元函数的连续性",
+      "target": 25,
+      "extracted": 25,
+      "raw_clean_found": 39,
+      "pairs_scanned": 10,
+      "api_calls": 10,
+      "errors": 1
+    },
+    {
+      "book": "peizhuan",
+      "chapter_id": "pz_ch03",
+      "chapter_name": "第3章 一元微分学",
+      "target": 25,
+      "extracted": 25,
+      "raw_clean_found": 47,
+      "pairs_scanned": 10,
+      "api_calls": 10,
+      "errors": 0
+    },
+    {
+      "book": "peizhuan",
+      "chapter_id": "pz_ch04",
+      "chapter_name": "第4章 一元函数积分学",
+      "target": 25,
+      "extracted": 25,
+      "raw_clean_found": 33,
+      "pairs_scanned": 10,
+      "api_calls": 10,
+      "errors": 0
+    },
+    {
+      "book": "peizhuan",
+      "chapter_id": "pz_ch05",
+      "chapter_name": "第5章 级数",
+      "target": 25,
+      "extracted": 25,
+      "raw_clean_found": 39,
+      "pairs_scanned": 10,
+      "api_calls": 10,
+      "errors": 0
+    },
+    {
+      "book": "peizhuan",
+      "chapter_id": "pz_ch06",
+      "chapter_name": "第6章 多元函数微分学",
+      "target": 25,
+      "extracted": 25,
+      "raw_clean_found": 38,
+      "pairs_scanned": 10,
+      "api_calls": 10,
+      "errors": 0
+    }
+  ],
+  "with_proof_sketch_zh": 373
+}

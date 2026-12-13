@@ -1,0 +1,34 @@
+{
+  "run_name": "lean4_pilot_kimina17b_drgrpo",
+  "steps": 0,
+  "final_val": {
+    "val-aux/peizhuan_whitebook_lean4/peizhuan/reward/mean@1": 0.0,
+    "val-core/peizhuan_whitebook_lean4/peizhuan/acc/mean@1": 0.0,
+    "val-aux/peizhuan_whitebook_lean4/whitebook/reward/mean@1": 0.0,
+    "val-core/peizhuan_whitebook_lean4/whitebook/acc/mean@1": 0.0,
+    "val-aux/num_turns/min": 2.0,
+    "val-aux/num_turns/max": 2.0,
+    "val-aux/num_turns/mean": 2.0
+  },
+  "ledger": {
+    "budget/rollouts_active": 64.0,
+    "budget/rollouts_discarded": 0.0,
+    "budget/rollouts_probe": 0.0,
+    "budget/rollouts_warmup": 0.0,
+    "budget/rollouts_padding": 0.0,
+    "budget/tokens_padding": 0.0,
+    "budget/rollouts_replay": 0.0,
+    "budget/total_generated_rollouts": 64.0,
+    "budget/tokens_active": 129768.0,
+    "budget/tokens_discarded": 0.0,
+    "budget/tokens_probe": 0.0,
+    "budget/tokens_warmup": 0.0,
+    "budget/tokens_replay": 0.0,
+    "budget/total_generated_tokens": 129768.0,
+    "budget/total_wall_clock": 171.298826341,
+    "budget/effective_rollout_ratio": 1.0,
+    "budget/time_rollout": 171.29849127900002,
+    "budget/time_select": 0.00033506199997646036
+  },
+  "last_metrics": {}
+}

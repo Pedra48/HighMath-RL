@@ -1,0 +1,33 @@
+{
+  "total_dialogues": 35328,
+  "build_seconds": 6.3,
+  "file_size_mb": 147.5,
+  "by_task_type": {
+    "mathlib_nl_to_lean4_refs": 7969,
+    "workbook_nl_to_lean4": 8992,
+    "workbook_nl_to_lean4_refs": 5500,
+    "mathlib_nl_to_lean4": 7750,
+    "zh_nl_to_lean4": 2117,
+    "turn3_retriever_repair": 3000
+  },
+  "by_domain": {
+    "topology": 3420,
+    "alg_order": 671,
+    "workbook": 14926,
+    "analysis": 6045,
+    "linalg": 3077,
+    "complex": 135,
+    "nat": 724,
+    "order": 1523,
+    "finset": 447,
+    "measure_fn": 732,
+    "polynomial": 925,
+    "set": 621,
+    "integral": 832,
+    "real": 255,
+    "matrix": 247,
+    "bigop": 322,
+    "module": 298,
+    "alg_ring": 128
+  }
+}

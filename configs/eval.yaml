@@ -1,0 +1,19 @@
+# Stage-4 Unified Chunked vLLM Prover Evaluation + MathlibRetriever + Multi-Round Self-Correction
+model: Goedel-LM/Goedel-Prover-V2-8B
+input_jsonl: datasets/splits/val.jsonl
+output_dir: outputs/eval
+n_samples: 8
+max_tokens: 12288
+temperature: 0.6
+top_p: 0.95
+chunk_size: 9
+use_retriever: true
+retriever_index_path: datasets/mathlib4_index/declarations.jsonl
+top_k: 15
+self_correct_rounds: 2
+lean_workers: 6
+lean_timeout_sec: 45
+pass_k:
+  - 1
+  - 4
+  - 8

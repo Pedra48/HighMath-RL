@@ -1,0 +1,34 @@
+# Lean 4 Dr. GRPO recipe for HighMath-RL (std-free group advantage + constant-length normalization)
+extends: ../../../RLVR-Library/configs/dr_grpo.yaml
+
+experiment:
+  run_name: highmath_lean_dr_grpo
+  seed: 42
+  output_dir: outputs/rl
+  mode: verl
+
+train:
+  total_steps: 60
+  prompt_batch_size: 8
+  rollout_budget_per_step: 64
+  adv_estimator: dr_grpo
+  reduction: constant_norm
+  group_balanced: false
+  max_response_length: 8192
+  kl_coef: 0.0
+  clip_low: 0.2
+  clip_high: 0.2
+  log_interval: 1
+  eval_interval: 10
+
+verl:
+  model: Goedel-LM/Goedel-Prover-V2-8B
+  train_files: datasets/splits/train.parquet
+  val_files: datasets/splits/val.parquet
+  max_prompt_length: 2048
+  max_model_len: 16384
+  strategy: fsdp2
+  entropy_checkpointing: true
+  custom_reward_path: rl/reward.py
+  lean_server_port: 18490
+  self_correct_mix_ratio: 0.5

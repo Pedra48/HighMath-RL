@@ -1,0 +1,50 @@
+# Lean 4 DAPO recipe for HighMath-RL (Clip-Higher + dynamic zero-variance refill + soft overlong penalty)
+extends: ../../../RLVR-Library/configs/dapo.yaml
+
+experiment:
+  run_name: highmath_lean_dapo
+  seed: 42
+  output_dir: outputs/rl
+  mode: verl
+
+train:
+  total_steps: 60
+  prompt_batch_size: 8
+  rollout_budget_per_step: 64
+  adv_estimator: grpo
+  reduction: token_mean
+  group_balanced: false
+  max_response_length: 8192
+  kl_coef: 0.0
+  clip_low: 0.2
+  clip_high: 0.28
+  log_interval: 1
+  eval_interval: 10
+
+post_rollout:
+  name: dapo_refill
+  params:
+    criterion: is_correct
+    max_refill_rounds: 4
+    max_rollouts_multiplier: 2.5
+    mask_overlong: true
+    overlong_group_policy: mask_only
+
+reward_shaper:
+  name: soft_overlong
+  params:
+    max_length: 8192
+    cache_length: 2048
+    penalty_factor: 1.0
+
+verl:
+  model: Goedel-LM/Goedel-Prover-V2-8B
+  train_files: datasets/splits/train.parquet
+  val_files: datasets/splits/val.parquet
+  max_prompt_length: 2048
+  max_model_len: 16384
+  strategy: fsdp2
+  entropy_checkpointing: true
+  custom_reward_path: rl/reward.py
+  lean_server_port: 18490
+  self_correct_mix_ratio: 0.5

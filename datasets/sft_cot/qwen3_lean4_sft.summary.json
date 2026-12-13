@@ -1,0 +1,23 @@
+{
+  "total_sft_dialogues": 2919,
+  "annotated_theorems": 2119,
+  "by_task_type": {
+    "turn2_nl_to_lean4": 2119,
+    "turn3_compiler_repair": 400,
+    "turn1_nl_reasoning": 400
+  },
+  "by_domain": {
+    "analysis": 1172,
+    "linalg": 1199,
+    "workbook": 548
+  },
+  "priority_included": [
+    "exists_deriv_eq_zero",
+    "exists_hasDerivAt_eq_slope",
+    "tendsto_iff_tendsto_subseq_of_monotone",
+    "LinearMap.det_smul",
+    "Matrix.adjugate_adjugate",
+    "Matrix.det_transpose",
+    "Matrix.det_smul"
+  ]
+}

@@ -1,0 +1,17 @@
+# Stage-2 Reasoning-Preserving CoT LoRA SFT + Goedel-Prover-V2 Weight Interpolation
+base_model: Goedel-LM/Goedel-Prover-V2-8B
+sft_jsonl: datasets/sft_cot/verified_cot_sft.jsonl
+out_dir: outputs/sft_cot
+require_cot: true
+min_cot_chars: 40
+epochs: 1.0
+lr: 2.0e-5
+lora_r: 32
+lora_alpha: 64
+lora_dropout: 0.05
+save_dtype: bfloat16
+interpolation_alpha: 0.7
+max_seq_len: 8192
+global_batch: 16
+val_size: 32
+seed: 42

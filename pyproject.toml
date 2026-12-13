@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "highmath-rl"
+version = "0.2.0"
+description = "Undergraduate Mathematics Formal Theorem Proving in Lean 4 v4.9.0 with Reasoning-Preserving SFT, Mathlib4 Retrieval, Compiler-Guided Self-Correction, and RLVR-Library."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "pyyaml>=6.0",
+    "requests>=2.31",
+]
+
+[project.optional-dependencies]
+data = [
+    "pandas>=2.0",
+    "pyarrow>=14.0",
+]
+sft = [
+    "torch>=2.1",
+    "transformers>=4.42",
+    "peft>=0.11",
+    "accelerate>=0.30",
+]
+rl = [
+    "torch>=2.1",
+    "verl>=0.9.1",
+    "vllm>=0.6.3",
+]
+dev = [
+    "pytest>=7.4",
+]
+
+[tool.setuptools]
+packages = ["lean", "data", "sft", "rl", "eval", "infra"]
+include-package-data = true
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"

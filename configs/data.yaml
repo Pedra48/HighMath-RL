@@ -1,0 +1,37 @@
+# Stage-1 Data Pipeline: 200-DPI VLM extraction, 4-Gate autoformalization audit & 80/20 stratified splits
+dpi: 200
+books_dir: /Users/bryangonzales/Desktop/研/科研/RLVR/Data
+toc_path: data/book_toc.json
+raw_output_path: datasets/raw/proofs_mvp.jsonl
+audited_output_path: datasets/audited/proofs_mvp_goedel_audited.jsonl
+splits_dir: datasets/splits
+formalizer_model: Goedel-LM/Goedel-Formalizer-V2-8B
+lean_version: v4.9.0
+per_chapter_target: 25
+
+gates:
+  gate1_syntax_and_anti_cheat: true
+  gate2_lean49_typecheck: true
+  gate2_timeout_sec: 45
+  gate3_nontriviality_probe: true
+  gate3_probe_tactics:
+    - trivial
+    - rfl
+    - simp
+    - aesop
+    - norm_num
+    - omega
+    - linarith
+  gate4_backtranslation_audit: true
+  gate4_accepted_verdicts:
+    - pass
+    - minor_fix
+
+split:
+  train_ratio: 0.80
+  val_ratio: 0.20
+  min_val_per_chapter: 2
+  stratify_by: chapter_id
+  prompt_style: goedel
+  with_embeddings: true
+  seed: 42

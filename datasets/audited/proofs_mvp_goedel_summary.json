@@ -1,0 +1,129 @@
+{
+  "total": 393,
+  "compile_ok": 297,
+  "compile_rate": 0.7557,
+  "trivial_filtered": 1,
+  "verified_ready": 296,
+  "ready_rate": 0.7532,
+  "verify_seconds": 177.0,
+  "by_book": {
+    "peizhuan": {
+      "total": 150,
+      "compile_ok": 144,
+      "verified_ready": 144,
+      "audited_verified": 110
+    },
+    "whitebook": {
+      "total": 243,
+      "compile_ok": 153,
+      "verified_ready": 152,
+      "audited_verified": 108
+    }
+  },
+  "by_chapter": {
+    "pz_ch01": {
+      "total": 25,
+      "compile_ok": 25,
+      "verified_ready": 25,
+      "audited_verified": 18
+    },
+    "pz_ch02": {
+      "total": 25,
+      "compile_ok": 24,
+      "verified_ready": 24,
+      "audited_verified": 18
+    },
+    "pz_ch03": {
+      "total": 25,
+      "compile_ok": 25,
+      "verified_ready": 25,
+      "audited_verified": 19
+    },
+    "pz_ch04": {
+      "total": 25,
+      "compile_ok": 24,
+      "verified_ready": 24,
+      "audited_verified": 22
+    },
+    "pz_ch05": {
+      "total": 25,
+      "compile_ok": 25,
+      "verified_ready": 25,
+      "audited_verified": 16
+    },
+    "pz_ch06": {
+      "total": 25,
+      "compile_ok": 21,
+      "verified_ready": 21,
+      "audited_verified": 17
+    },
+    "wb_ch01": {
+      "total": 18,
+      "compile_ok": 16,
+      "verified_ready": 16,
+      "audited_verified": 10
+    },
+    "wb_ch02": {
+      "total": 25,
+      "compile_ok": 22,
+      "verified_ready": 22,
+      "audited_verified": 19
+    },
+    "wb_ch03": {
+      "total": 25,
+      "compile_ok": 16,
+      "verified_ready": 16,
+      "audited_verified": 12
+    },
+    "wb_ch04": {
+      "total": 25,
+      "compile_ok": 8,
+      "verified_ready": 8,
+      "audited_verified": 6
+    },
+    "wb_ch05": {
+      "total": 25,
+      "compile_ok": 21,
+      "verified_ready": 20,
+      "audited_verified": 14
+    },
+    "wb_ch06": {
+      "total": 25,
+      "compile_ok": 17,
+      "verified_ready": 17,
+      "audited_verified": 11
+    },
+    "wb_ch07": {
+      "total": 25,
+      "compile_ok": 13,
+      "verified_ready": 13,
+      "audited_verified": 12
+    },
+    "wb_ch08": {
+      "total": 25,
+      "compile_ok": 17,
+      "verified_ready": 17,
+      "audited_verified": 10
+    },
+    "wb_ch09": {
+      "total": 25,
+      "compile_ok": 10,
+      "verified_ready": 10,
+      "audited_verified": 6
+    },
+    "wb_ch10": {
+      "total": 25,
+      "compile_ok": 13,
+      "verified_ready": 13,
+      "audited_verified": 8
+    }
+  },
+  "audited_verified": 218,
+  "audited_rate": 0.5547,
+  "gate4_verdicts": {
+    "reject": 78,
+    "skipped_uncompiled": 97,
+    "pass": 183,
+    "minor_fix": 35
+  }
+}

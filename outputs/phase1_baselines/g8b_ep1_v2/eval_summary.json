@@ -1,0 +1,138 @@
+{
+  "model": "Goedel-LM/Goedel-Prover-V2-8B+undergrad_sft",
+  "n_samples": 8,
+  "max_tokens": 4096,
+  "verify_seconds": 14.8,
+  "overall": {
+    "problems": 45,
+    "solved_any": 0,
+    "pass@1": 0.0,
+    "pass@4": 0.0,
+    "pass@8": 0.0,
+    "truncated_rate": 0.075,
+    "reasons": {
+      "compile_err": 360
+    },
+    "proved_len_p50_p90_max": [
+      0.0,
+      0.0,
+      0
+    ],
+    "failed_len_p50_p90_max": [
+      407.0,
+      2179.0,
+      4096
+    ]
+  },
+  "by_book": {
+    "peizhuan": {
+      "problems": 22,
+      "solved_any": 0,
+      "pass@1": 0.0,
+      "pass@4": 0.0,
+      "pass@8": 0.0,
+      "truncated_rate": 0.1023,
+      "reasons": {
+        "compile_err": 176
+      },
+      "proved_len_p50_p90_max": [
+        0.0,
+        0.0,
+        0
+      ],
+      "failed_len_p50_p90_max": [
+        535.0,
+        4096.0,
+        4096
+      ]
+    },
+    "whitebook": {
+      "problems": 23,
+      "solved_any": 0,
+      "pass@1": 0.0,
+      "pass@4": 0.0,
+      "pass@8": 0.0,
+      "truncated_rate": 0.0489,
+      "reasons": {
+        "compile_err": 184
+      },
+      "proved_len_p50_p90_max": [
+        0.0,
+        0.0,
+        0
+      ],
+      "failed_len_p50_p90_max": [
+        311.0,
+        822.0,
+        4096
+      ]
+    }
+  },
+  "by_chapter": {
+    "pz_ch01": {
+      "solved": 0,
+      "total": 4
+    },
+    "pz_ch02": {
+      "solved": 0,
+      "total": 4
+    },
+    "pz_ch03": {
+      "solved": 0,
+      "total": 4
+    },
+    "pz_ch04": {
+      "solved": 0,
+      "total": 4
+    },
+    "pz_ch05": {
+      "solved": 0,
+      "total": 3
+    },
+    "pz_ch06": {
+      "solved": 0,
+      "total": 3
+    },
+    "wb_ch01": {
+      "solved": 0,
+      "total": 2
+    },
+    "wb_ch02": {
+      "solved": 0,
+      "total": 4
+    },
+    "wb_ch03": {
+      "solved": 0,
+      "total": 2
+    },
+    "wb_ch04": {
+      "solved": 0,
+      "total": 2
+    },
+    "wb_ch05": {
+      "solved": 0,
+      "total": 3
+    },
+    "wb_ch06": {
+      "solved": 0,
+      "total": 2
+    },
+    "wb_ch07": {
+      "solved": 0,
+      "total": 2
+    },
+    "wb_ch08": {
+      "solved": 0,
+      "total": 2
+    },
+    "wb_ch09": {
+      "solved": 0,
+      "total": 2
+    },
+    "wb_ch10": {
+      "solved": 0,
+      "total": 2
+    }
+  },
+  "solved_ids": []
+}

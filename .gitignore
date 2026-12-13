@@ -1,0 +1,44 @@
+# Experiment & runtime outputs (keep archived Phase-1 baseline summaries tracked)
+outputs/*
+!outputs/phase1_baselines/
+
+# Large generated datasets, SFT corpora, raw caches & uncompressed indices
+datasets/sft_cot/*.jsonl
+datasets/sft_cot/*.jsonl.gz
+datasets/sft_cot/*.parquet
+datasets/sft_cot/*cache*
+datasets/mathlib4_index/declarations.jsonl
+datasets/raw/vlm_cache/
+
+# Large weight / environment / media archives
+*.tar.gz
+*.tgz
+*.tar
+*.zip
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.gguf
+*.onnx
+*.h5
+*.pdf
+
+# Python caches & build artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.venv/
+
+# Secrets & local credentials
+*secret*
+minimax.json
+*.key
+.env
+
+# OS metadata
+.DS_Store

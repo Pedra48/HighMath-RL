@@ -1,0 +1,151 @@
+{
+  "model": "Goedel-LM/Goedel-Prover-V2-8B",
+  "n_samples": 8,
+  "max_tokens": 12288,
+  "verify_seconds": 233.1,
+  "overall": {
+    "problems": 45,
+    "solved_any": 1,
+    "pass@1": 0.0028,
+    "pass@4": 0.0111,
+    "pass@8": 0.0222,
+    "truncated_rate": 0.6528,
+    "reasons": {
+      "compile_err": 125,
+      "sig_mismatch": 68,
+      "no_code_block": 122,
+      "banned_token": 44,
+      "proved": 1
+    },
+    "proved_len_p50_p90_max": [
+      3615.0,
+      3615.0,
+      3615
+    ],
+    "failed_len_p50_p90_max": [
+      12288.0,
+      12288.0,
+      12288
+    ]
+  },
+  "by_book": {
+    "peizhuan": {
+      "problems": 22,
+      "solved_any": 0,
+      "pass@1": 0.0,
+      "pass@4": 0.0,
+      "pass@8": 0.0,
+      "truncated_rate": 0.733,
+      "reasons": {
+        "compile_err": 48,
+        "sig_mismatch": 43,
+        "no_code_block": 56,
+        "banned_token": 29
+      },
+      "proved_len_p50_p90_max": [
+        0.0,
+        0.0,
+        0
+      ],
+      "failed_len_p50_p90_max": [
+        12288.0,
+        12288.0,
+        12288
+      ]
+    },
+    "whitebook": {
+      "problems": 23,
+      "solved_any": 1,
+      "pass@1": 0.0054,
+      "pass@4": 0.0217,
+      "pass@8": 0.0435,
+      "truncated_rate": 0.5761,
+      "reasons": {
+        "compile_err": 77,
+        "sig_mismatch": 25,
+        "no_code_block": 66,
+        "banned_token": 15,
+        "proved": 1
+      },
+      "proved_len_p50_p90_max": [
+        3615.0,
+        3615.0,
+        3615
+      ],
+      "failed_len_p50_p90_max": [
+        12288.0,
+        12288.0,
+        12288
+      ]
+    }
+  },
+  "by_chapter": {
+    "pz_ch01": {
+      "solved": 0,
+      "total": 4
+    },
+    "pz_ch02": {
+      "solved": 0,
+      "total": 4
+    },
+    "pz_ch03": {
+      "solved": 0,
+      "total": 4
+    },
+    "pz_ch04": {
+      "solved": 0,
+      "total": 4
+    },
+    "pz_ch05": {
+      "solved": 0,
+      "total": 3
+    },
+    "pz_ch06": {
+      "solved": 0,
+      "total": 3
+    },
+    "wb_ch01": {
+      "solved": 0,
+      "total": 2
+    },
+    "wb_ch02": {
+      "solved": 1,
+      "total": 4
+    },
+    "wb_ch03": {
+      "solved": 0,
+      "total": 2
+    },
+    "wb_ch04": {
+      "solved": 0,
+      "total": 2
+    },
+    "wb_ch05": {
+      "solved": 0,
+      "total": 3
+    },
+    "wb_ch06": {
+      "solved": 0,
+      "total": 2
+    },
+    "wb_ch07": {
+      "solved": 0,
+      "total": 2
+    },
+    "wb_ch08": {
+      "solved": 0,
+      "total": 2
+    },
+    "wb_ch09": {
+      "solved": 0,
+      "total": 2
+    },
+    "wb_ch10": {
+      "solved": 0,
+      "total": 2
+    }
+  },
+  "solved_ids": [
+    "wb_ch02_015"
+  ]
+}

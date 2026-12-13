@@ -1,0 +1,21 @@
+# Hardened Colab GPU execution configuration for HighMath-RL
+gpus:
+  - G4
+  - A100
+allow_h100: false
+high_mem: false
+poll_sec: 30
+max_wall_sec: 10800
+max_cu_budget: 25.0
+small_first_download: true
+small_file_threshold_mb: 5.0
+max_grab_rounds: 60
+grab_sleep_sec: 30.0
+remote_work_dir: /content/highmath_work
+colab_bin: /opt/anaconda3/bin/colab
+cu_rates_per_hour:
+  T4: 1.96
+  L4: 4.82
+  G4: 5.40
+  A100: 13.08
+  H100: 26.50
